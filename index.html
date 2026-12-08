@@ -17,10 +17,18 @@
   
     <div class="progress">
         <div class="level 1">
+          <h2>Level 1</h2>
           <form>
-            <button class="level1" >Level 1</button>
+            <button class="level" >Start</button>
           </form>
         </div>
+        <div class="level 2">
+          <h2>Level 2</h2>
+          <form>
+            <button class="level" >Start</button>
+          </form>
+        </div>
+      
     </div>
      
     
@@ -40,7 +48,15 @@ h1 {
         flex-width: 1000px;
         justify-content: center;
       }
-    
+h2 {
+  font-size: 1rem;
+  margin-bottom: 50px;
+  color: white;
+  display: flex;
+  flex-width: 1000px;
+  justify-content: center;
+}
+
 nav {
     position: fixed;
     top: 0;
@@ -53,6 +69,9 @@ nav {
     flex-direction: column;
     padding-top: 24px;
     z-index: 100;
+    decoration: none;
+    color: orange;
+    font-size: 1rem;
 }
 
 nav a:hover,
@@ -66,8 +85,10 @@ nav a.active {
       display: flex;
       flex-width: 1000px;
       justify-content: center;
+      flex-height: 700px;
+      overflow-y: auto;
       }
-.level1 {
+.level {
   width:150px;
   height: 150px;
   font-size: 2rem;
@@ -76,7 +97,11 @@ nav a.active {
   background-color: #1b1b1b;
   color: orange;
   cursor: pointer;
+  margin: 100px;
 }
+.level:hover {
+  background-color: orange;
+  border-color: none;
     </style>
   </body>
 </html>
