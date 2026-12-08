@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
   <head>
-    
+<link href="https://googleapis.com" rel="stylesheet">
   </head>
   
   <body>
@@ -22,13 +22,13 @@
     <div class="progress">
         <div class="level">
           <h2>Level 1</h2>
-          <form>
+          
             <button class="level1" >Start</button>
-          </form>
+          
           <h2>Level 2</h2>
-          <form>
+          
             <button class="level1" >Start</button>
-          </form>
+          
         </div>
       
     </div>
@@ -44,19 +44,22 @@ body {
 }
     
 .title {
-        font-size: 1.6rem;
+        font-size: 3rem;
         color: orange;
         display: flex;
         flex-width: 1000px;
         justify-content: center;
+        margin-bottom: 100px;
       }
 .motto {
-  display: flex;
-  justify-content: center;
-  flex-width: 1000px;
-  font-size: 1.2rem;
-  color: orange;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-style: italic;
+  font-weight: 500;
+  font-size: 1.5rem;
+  letter-spacing: 0.02em; /* Gives italic letters room to breathe */
+  line-height: 1.4;
 }
+
 h2 {
   font-size: 1rem;
   margin-bottom: 50px;
@@ -78,11 +81,13 @@ nav {
     flex-direction: column;
     padding-top: 24px;
     z-index: 100;
-    decoration: none;
-    font-color: orange;
-    font-size: 1rem;
 }
-
+nav a {
+  decoration: none;
+  font-color: orange;
+  font-size: 1rem;
+  padding-bottom: 70px;
+}
 nav a:hover,
 nav a.active {
     color: #64dee9;
