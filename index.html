@@ -16,6 +16,7 @@
     </nav>
   
     <div class="features">
+      <h2>Features</h2>
     <ul>
       <li>Gamified Progress</li>
       <li>Learn How to Use AI</li>
@@ -37,13 +38,44 @@
         border-color: white;
       }
       nav {
-        display: flex;
-        flex-direction: column;
-        align-items: main-start;
-        gap: 20px;
-        font-color: white;
-        decorators: none;
-      }
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 250px;
+    height: 100vh;
+    background-color: #151515;
+    border-right: 1px solid #2c2c2c;
+    display: flex;
+    flex-direction: column;
+    padding-top: 24px;
+    z-index: 100;
+}
+
+nav a {
+    display: block;
+    width: 100%;
+    padding: 18px 28px;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    letter-spacing: 0.4px;
+    border-bottom: 1px solid #2c2c2c;
+    border-left: 3px solid transparent;
+    transition: background-color 0.2s ease, color 0.2s ease, border-left-color 0.2s ease;
+}
+
+nav a:first-child {
+    border-top: 1px solid #2c2c2c;
+}
+
+nav a:hover,
+nav a.active {
+    color: #64dee9;
+    background-color: #222222;
+    border-left-color: #64dee9;
+}
+
       .title {
         font-size: 1.6rem;
         color: white;
