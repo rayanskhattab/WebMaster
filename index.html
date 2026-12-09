@@ -3,7 +3,9 @@
   <head>
 <link href="https://googleapis.com" rel="stylesheet">
   </head>
-  
+  <nav class="topnav">
+    <a href="/#">About Us</a>
+    <a href="/#">Sign In</a>
   <body>
   <div class="title">
     Neural Nest
@@ -70,12 +72,51 @@ h2 {
   flex-width: 1000px;
   justify-content: center;
 }
+.topnav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 1000px;
+    height: 100vh;
+    background-color: #151515;
+    border-right: 1px solid #2c2c2c;
+    display: flex;
+    flex-direction: row;
+    padding-top: 24px;
+    z-index: 100;
+    margin-bottom: 50px;
+}
+
+.topnav a {
+    display: block;
+    width: 100%;
+    padding: 18px 28px;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    letter-spacing: 0.4px;
+    border-bottom: 1px;
+    border-left: 3px solid transparent;
+    transition: background-color 0.2s ease, color 0.2s ease, border-left-color 0.2s ease;
+}
+
+.topnav a:first-child {
+    border-top: 1px solid white;
+}
+
+.topnav a:hover,
+.topnav a.active {
+    color:  orange;
+    background-color: #222222;
+    border-left-color: orange;
+}
 
 nav {
     position: fixed;
     top: 0;
     left: 0;
-    width: 200px;
+    width: 150px;
     height: 100vh;
     background-color: #151515;
     border-right: 1px solid #2c2c2c;
