@@ -3,10 +3,12 @@
   <head>
 <link href="https://googleapis.com" rel="stylesheet">
   </head>
+  <body>
+    
   <nav class="topnav">
     <a href="/#">About Us</a>
     <a href="/#">Sign In</a>
-  <body>
+  </nav>
   <div class="title">
     Neural Nest
   </div>
@@ -23,11 +25,11 @@
     <div class="progress">
           <h2>Level 1</h2>
           
-            <button class="level1" >Start</button>
+            <button>Start</button>
           
           <h2>Level 2</h2>
           
-            <button class="level1" >Start</button>
+            <button>Start</button>
           
         </div>
       
@@ -152,13 +154,13 @@ nav a.active {
 }
 .progress {
       display: flex;
-      flex-width: 1000px;
+      flex-width: 500px;
       justify-content: center;
       flex-height: 500px;
       overflow-y: auto;
       flex-direction: column;
       }
-.level1 {
+button {
   width:70px;
   height: 70px;
   font-size: 1rem;
@@ -169,7 +171,7 @@ nav a.active {
   cursor: pointer;
   margin: 100px;
 }
-.level1:hover {
+button:hover {
   background-color: orange;
   border-color: none;
     </style>
