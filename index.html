@@ -5,7 +5,6 @@
   </head>
   
   <body>
-    
   <div class="title">
     Neural Nest
   </div>
@@ -85,19 +84,31 @@ nav {
     padding-top: 24px;
     z-index: 100;
 }
+
 nav a {
-  decoration: none;
-  font-color: orange;
-  font-size: 1rem;
-  padding-bottom: 70px;
+    display: block;
+    width: 100%;
+    padding: 18px 28px;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    letter-spacing: 0.4px;
+    border-bottom: 1px solid orange;
+    border-left: 3px solid transparent;
+    transition: background-color 0.2s ease, color 0.2s ease, border-left-color 0.2s ease;
 }
+
+nav a:first-child {
+    border-top: 1px solid orange;
+}
+
 nav a:hover,
 nav a.active {
     color: #64dee9;
     background-color: #222222;
-    border-left-color: #FFA500;
+    border-left-color: #64dee9;
 }
-
 .progress {
       display: flex;
       flex-width: 1000px;
